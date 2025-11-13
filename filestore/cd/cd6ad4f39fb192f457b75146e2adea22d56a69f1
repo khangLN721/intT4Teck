@@ -1,0 +1,23 @@
+
+                .o_company_1_layout {
+                font-family: Lato;
+                &.o_report_layout_standard {
+                    h2 {
+                        color: #af1b14;
+                    }
+                    #informations strong {
+                        color: #af524e;
+                    }
+                    #total strong{
+                        color: #af1b14;
+                    }
+                    .totals_taxes_company_currency strong{
+                        color: #af1b14;
+                    }
+                    table {
+                        thead {
+                            color: #af524e;
+                        }
+                    }
+                }
+            }
