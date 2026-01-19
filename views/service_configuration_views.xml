@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    
+    <!-- ============================================================ -->
+    <!-- SERVICE TYPE VIEWS -->
+    <!-- ============================================================ -->
+    
+    <record id="view_service_type_tree" model="ir.ui.view">
+        <field name="name">service.type.tree</field>
+        <field name="model">service.type</field>
+        <field name="arch" type="xml">
+            <list string="Service Types">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="service_count"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_service_type_form" model="ir.ui.view">
+        <field name="name">service.type.form</field>
+        <field name="model">service.type</field>
+        <field name="arch" type="xml">
+            <form string="Service Type">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" 
+                            invisible="active"/>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="code"/>
+                            <field name="sequence"/>
+                        </group>
+                        <group>
+                            <field name="active"/>
+                            <field name="color" widget="color_picker"/>
+                            <field name="service_count"/>
+                        </group>
+                    </group>
+                    <group>
+                        <field name="description" placeholder="Mô tả loại dịch vụ..."/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_service_type" model="ir.actions.act_window">
+        <field name="name">Service Types</field>
+        <field name="res_model">service.type</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Tạo loại dịch vụ đầu tiên
+            </p>
+            <p>
+                Loại dịch vụ giúp phân loại và quản lý các dịch vụ hiệu quả hơn.
+            </p>
+        </field>
+    </record>
+
+    <!-- ============================================================ -->
+    <!-- TASK TEMPLATE VIEWS -->
+    <!-- ============================================================ -->
+    
+    <record id="view_service_task_template_tree" model="ir.ui.view">
+        <field name="name">service.task.template.tree</field>
+        <field name="model">service.task.template</field>
+        <field name="arch" type="xml">
+            <list string="Task Templates">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="priority" widget="priority"/>
+                <field name="estimated_hours" widget="float_time"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_service_task_template_form" model="ir.ui.view">
+        <field name="name">service.task.template.form</field>
+        <field name="model">service.task.template</field>
+        <field name="arch" type="xml">
+            <form string="Task Template">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" 
+                            invisible="active"/>
+                    <group>
+                        <group>
+                            <field name="name"/>
+                            <field name="priority" widget="priority"/>
+                            <field name="estimated_hours" widget="float_time"/>
+                        </group>
+                        <group>
+                            <field name="sequence"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Description" name="description">
+                            <field name="description" placeholder="Mô tả công việc mẫu..."/>
+                        </page>
+                        <page string="Related Processes" name="processes">
+                            <field name="business_process_ids">
+                                <list>
+                                    <field name="name"/>
+                                    <field name="service_id"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_service_task_template" model="ir.actions.act_window">
+        <field name="name">Task Templates</field>
+        <field name="res_model">service.task.template</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Tạo mẫu công việc đầu tiên
+            </p>
+            <p>
+                Mẫu công việc giúp tạo task nhanh chóng với thông tin định sẵn.
+            </p>
+        </field>
+    </record>
+
+    <!-- ============================================================ -->
+    <!-- BUSINESS TEMPLATE VIEWS -->
+    <!-- ============================================================ -->
+    
+    <record id="view_service_business_template_tree" model="ir.ui.view">
+        <field name="name">service.business.template.tree</field>
+        <field name="model">service.business.template</field>
+        <field name="arch" type="xml">
+            <list string="Business Process Templates">
+                <field name="sequence" widget="handle"/>
+                <field name="name"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_service_business_template_form" model="ir.ui.view">
+        <field name="name">service.business.template.form</field>
+        <field name="model">service.business.template</field>
+        <field name="arch" type="xml">
+            <form string="Business Process Template">
+                <sheet>
+                    <widget name="web_ribbon" title="Archived" bg_color="text-bg-danger" 
+                            invisible="active"/>
+                    <group>
+                        <field name="name"/>
+                        <field name="sequence"/>
+                        <field name="active"/>
+                    </group>
+                    <group>
+                        <field name="description" placeholder="Mô tả quy trình nghiệp vụ..."/>
+                    </group>
+                    <notebook>
+                        <page string="Process Steps" name="steps">
+                            <field name="step_ids">
+                                <list editable="bottom">
+                                    <field name="sequence" widget="handle"/>
+                                    <field name="name"/>
+                                    <field name="task_template_id"/>
+                                    <field name="description"/>
+                                </list>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_service_business_template" model="ir.actions.act_window">
+        <field name="name">Business Process Templates</field>
+        <field name="res_model">service.business.template</field>
+        <field name="view_mode">list,form</field>
+        <field name="help" type="html">
+            <p class="o_view_nocontent_smiling_face">
+                Tạo mẫu quy trình nghiệp vụ đầu tiên
+            </p>
+            <p>
+                Mẫu quy trình giúp chuẩn hóa và tạo nhanh các quy trình nghiệp vụ.
+            </p>
+        </field>
+    </record>
+
+</odoo>

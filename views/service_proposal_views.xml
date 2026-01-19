@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_service_proposal_tree" model="ir.ui.view">
+        <field name="name">service.proposal.tree</field>
+        <field name="model">service.proposal</field>
+        <field name="arch" type="xml">
+            <list string="Proposals">
+                <field name="name"/>
+                <field name="service_id"/>
+                <field name="state"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="view_service_proposal_form" model="ir.ui.view">
+        <field name="name">service.proposal.form</field>
+        <field name="model">service.proposal</field>
+        <field name="arch" type="xml">
+            <form string="Proposal">
+                <header>
+                    <button name="action_submit" string="Submit" type="object" invisible="state != 'draft'"/>
+                    <button name="action_approve" string="Approve" type="object" invisible="state != 'submitted'"/>
+                    <field name="state" widget="statusbar"/>
+                </header>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="service_id"/>
+                        <field name="proposal_type"/>
+                        <field name="reason"/>
+                    </group>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="view_service_proposal_search" model="ir.ui.view">
+        <field name="name">service.proposal.search</field>
+        <field name="model">service.proposal</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <filter string="Draft" name="draft" domain="[('state','=','draft')]"/>
+            </search>
+        </field>
+    </record>
+
+    <record id="action_service_proposal" model="ir.actions.act_window">
+        <field name="name">Proposals</field>
+        <field name="res_model">service.proposal</field>
+        <field name="view_mode">list,form</field>
+    </record>
+</odoo>

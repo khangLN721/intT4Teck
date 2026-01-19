@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    
+    <!-- Menu chính: Customer Service Management -->
+    <menuitem id="menu_customer_service_root"
+              name="Customer Service"
+              sequence="10"
+              web_icon="customer_service_management,static/description/icon.png"/>
+
+    <!-- Sub menu: Services -->
+    <menuitem id="menu_service_service"
+              name="Services"
+              parent="menu_customer_service_root"
+              action="action_service_service"
+              sequence="10"/>
+
+    <!-- Sub menu: Business Processes -->
+    <menuitem id="menu_service_business"
+              name="Business Processes"
+              parent="menu_customer_service_root"
+              action="action_service_business"
+              sequence="20"/>
+
+    <!-- Sub menu: Tasks -->
+    <menuitem id="menu_service_task"
+              name="Tasks"
+              parent="menu_customer_service_root"
+              action="action_service_task"
+              sequence="30"/>
+
+    <!-- Sub menu: Proposals -->
+    <menuitem id="menu_service_proposal"
+              name="Proposals"
+              parent="menu_customer_service_root"
+              action="action_service_proposal"
+              sequence="40"/>
+
+    <!-- Sub menu: Audit Logs -->
+    <menuitem id="menu_service_audit_log"
+              name="Audit Logs"
+              parent="menu_customer_service_root"
+              action="action_service_audit_log"
+              sequence="50"
+              groups="group_service_manager"/>
+
+
+
+    <!-- ============================================================ -->
+    <!-- CONFIGURATION MENU -->
+    <!-- ============================================================ -->
+
+    <menuitem id="menu_service_configuration"
+            name="Cấu hình"
+            parent="menu_customer_service_root"
+            sequence="100"/>
+
+    <!-- Sub menu: Service Types -->
+    <menuitem id="menu_service_type"
+            name="Loại dịch vụ"
+            parent="menu_service_configuration"
+            action="action_service_type"
+            sequence="10"/>
+
+    <!-- Sub menu: Task Templates -->
+    <menuitem id="menu_service_task_template"
+            name="Mẫu công việc"
+            parent="menu_service_configuration"
+            action="action_service_task_template"
+            sequence="20"/>
+
+    <!-- Sub menu: Business Process Templates -->
+    <menuitem id="menu_service_business_template"
+            name="Mẫu quy trình nghiệp vụ"
+            parent="menu_service_configuration"
+            action="action_service_business_template"
+            sequence="30"/>
+
+    <!-- Chuyển Business Processes vào Configuration -->
+    <menuitem id="menu_service_business"
+            name="Quy trình nghiệp vụ"
+            parent="menu_service_configuration"
+            action="action_service_business"
+            sequence="40"/>
+
+</odoo>

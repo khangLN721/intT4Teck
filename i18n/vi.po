@@ -1,0 +1,784 @@
+# Translation of Odoo Server.
+# This file contains the translation of the following modules:
+#   * customer_service_management
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 19.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-01-18 10:00:00\n"
+"PO-Revision-Date: 2025-01-18 10:00:00\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: vi\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#. module: customer_service_management
+#: model:ir.module.category,name:customer_service_management.module_category_customer_service
+msgid "Customer Service"
+msgstr "Dịch vụ khách hàng"
+
+#. module: customer_service_management
+#: model:ir.module.category,description:customer_service_management.module_category_customer_service
+msgid "Quản lý dịch vụ khách hàng"
+msgstr "Quản lý dịch vụ khách hàng"
+
+#. module: customer_service_management
+#: model:res.groups,name:customer_service_management.group_service_user
+msgid "Service User"
+msgstr "Nhân viên dịch vụ"
+
+#. module: customer_service_management
+#: model:res.groups,name:customer_service_management.group_service_manager
+msgid "Service Manager"
+msgstr "Quản lý dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_customer_service_root
+msgid "Customer Service"
+msgstr "Dịch vụ khách hàng"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_service
+#: model:ir.actions.act_window,name:customer_service_management.action_service_service
+msgid "Services"
+msgstr "Dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_business
+#: model:ir.actions.act_window,name:customer_service_management.action_service_business
+msgid "Business Processes"
+msgstr "Quy trình nghiệp vụ"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_task
+#: model:ir.actions.act_window,name:customer_service_management.action_service_task
+msgid "Tasks"
+msgstr "Công việc"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_proposal
+#: model:ir.actions.act_window,name:customer_service_management.action_service_proposal
+msgid "Proposals"
+msgstr "Đề xuất xử lý"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_audit_log
+#: model:ir.actions.act_window,name:customer_service_management.action_service_audit_log
+msgid "Audit Logs"
+msgstr "Nhật ký hoạt động"
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_service
+msgid "Customer Service"
+msgstr "Dịch vụ khách hàng"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__name
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_service_tree
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_service_search
+msgid "Service Name"
+msgstr "Tên dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__customer_id
+msgid "Customer"
+msgstr "Khách hàng"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__description
+msgid "Description"
+msgstr "Mô tả"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__state
+msgid "Status"
+msgstr "Trạng thái"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__start_date
+msgid "Start Date"
+msgstr "Ngày bắt đầu"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__end_date
+msgid "End Date"
+msgstr "Ngày kết thúc"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__responsible_user_id
+msgid "Responsible Person"
+msgstr "Người phụ trách"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__business_ids
+msgid "Business Processes"
+msgstr "Quy trình nghiệp vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__task_ids
+msgid "Tasks"
+msgstr "Công việc"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__proposal_ids
+msgid "Proposals"
+msgstr "Đề xuất"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__task_count
+msgid "Task Count"
+msgstr "Số công việc"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__business_count
+msgid "Business Count"
+msgstr "Số quy trình"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__proposal_count
+msgid "Proposal Count"
+msgstr "Số đề xuất"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_service__state
+msgid "Draft"
+msgstr "Nháp"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_service__state
+msgid "Active"
+msgstr "Hoạt động"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_service__state
+msgid "Suspended"
+msgstr "Tạm dừng"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_service__state
+msgid "Closed"
+msgstr "Đã đóng"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_service_form
+msgid "Activate"
+msgstr "Kích hoạt"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_service_form
+msgid "Suspend"
+msgstr "Tạm dừng"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_service_form
+msgid "Resume"
+msgstr "Tiếp tục"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_service_form
+msgid "Close"
+msgstr "Đóng"
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_business
+msgid "Service Business Process"
+msgstr "Quy trình nghiệp vụ dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_business__name
+msgid "Business Process Name"
+msgstr "Tên quy trình nghiệp vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_business__service_id
+msgid "Service"
+msgstr "Dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_business__sequence
+msgid "Sequence"
+msgstr "Thứ tự"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_business__is_active
+msgid "Active"
+msgstr "Đang hoạt động"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_business__task_ids
+msgid "Related Tasks"
+msgstr "Công việc liên quan"
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_task
+msgid "Service Task"
+msgstr "Công việc dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task__name
+msgid "Task Name"
+msgstr "Tên công việc"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task__business_id
+msgid "Business Process"
+msgstr "Quy trình nghiệp vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task__assigned_user_id
+msgid "Assigned To"
+msgstr "Người thực hiện"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task__deadline
+msgid "Deadline"
+msgstr "Hạn hoàn thành"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task__priority
+msgid "Priority"
+msgstr "Mức ưu tiên"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task__notes
+msgid "Notes"
+msgstr "Ghi chú"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task__is_overdue
+msgid "Is Overdue"
+msgstr "Quá hạn"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_task__priority
+msgid "Low"
+msgstr "Thấp"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_task__priority
+msgid "Normal"
+msgstr "Bình thường"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_task__priority
+msgid "High"
+msgstr "Cao"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_task__priority
+msgid "Urgent"
+msgstr "Khẩn cấp"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_task__state
+msgid "To Do"
+msgstr "Cần làm"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_task__state
+msgid "In Progress"
+msgstr "Đang thực hiện"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_task__state
+msgid "Done"
+msgstr "Hoàn thành"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_task__state
+msgid "Cancelled"
+msgstr "Đã hủy"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_task_form
+msgid "Start"
+msgstr "Bắt đầu"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_task_search
+msgid "My Tasks"
+msgstr "Công việc của tôi"
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_proposal
+msgid "Service Proposal"
+msgstr "Đề xuất xử lý dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__name
+msgid "Proposal Title"
+msgstr "Tiêu đề đề xuất"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__proposal_type
+msgid "Proposal Type"
+msgstr "Loại đề xuất"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__reason
+msgid "Reason"
+msgstr "Lý do"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__requested_by
+msgid "Requested By"
+msgstr "Người đề xuất"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__approved_by
+msgid "Approved/Rejected By"
+msgstr "Người phê duyệt/Từ chối"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__approval_date
+msgid "Approval Date"
+msgstr "Ngày phê duyệt"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__approval_note
+msgid "Approval Note"
+msgstr "Ghi chú phê duyệt"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__new_end_date
+msgid "New End Date"
+msgstr "Ngày kết thúc mới"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_proposal__scope_changes
+msgid "Scope Changes"
+msgstr "Thay đổi phạm vi"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_proposal__proposal_type
+msgid "Extend Service"
+msgstr "Gia hạn dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_proposal__proposal_type
+msgid "Suspend Service"
+msgstr "Tạm dừng dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_proposal__proposal_type
+msgid "Change Scope"
+msgstr "Thay đổi phạm vi"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_proposal__proposal_type
+msgid "Close Service"
+msgstr "Đóng dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_proposal__state
+msgid "Submitted"
+msgstr "Đã gửi"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_proposal__state
+msgid "Approved"
+msgstr "Đã phê duyệt"
+
+#. module: customer_service_management
+#: model:ir.model.fields,selection:customer_service_management.field_service_proposal__state
+msgid "Rejected"
+msgstr "Đã từ chối"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_proposal_form
+msgid "Submit"
+msgstr "Gửi đề xuất"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_proposal_form
+msgid "Approve"
+msgstr "Phê duyệt"
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_audit_log
+msgid "Service Audit Log"
+msgstr "Nhật ký hoạt động"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_audit_log__model
+msgid "Model"
+msgstr "Mô hình"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_audit_log__record_id
+msgid "Record ID"
+msgstr "ID bản ghi"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_audit_log__action
+msgid "Action"
+msgstr "Hành động"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_audit_log__user_id
+msgid "User"
+msgstr "Người thực hiện"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_audit_log__create_date
+msgid "Date"
+msgstr "Ngày tạo"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_audit_log__record_reference
+msgid "Record Reference"
+msgstr "Tham chiếu bản ghi"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_audit_log_search
+msgid "My Actions"
+msgstr "Hành động của tôi"
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_service.py:0
+#, python-format
+msgid "Only draft services can be activated."
+msgstr "Chỉ dịch vụ ở trạng thái nháp mới có thể kích hoạt."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_service.py:0
+#, python-format
+msgid "Only active services can be suspended."
+msgstr "Chỉ dịch vụ đang hoạt động mới có thể tạm dừng."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_service.py:0
+#, python-format
+msgid "Only suspended services can be resumed."
+msgstr "Chỉ dịch vụ đang tạm dừng mới có thể tiếp tục."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_service.py:0
+#, python-format
+msgid "Service is already closed."
+msgstr "Dịch vụ đã được đóng."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_service.py:0
+#, python-format
+msgid "Only closed services can be reopened."
+msgstr "Chỉ dịch vụ đã đóng mới có thể mở lại."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_task.py:0
+#, python-format
+msgid "Only \"To Do\" tasks can be started."
+msgstr "Chỉ công việc \"Cần làm\" mới có thể bắt đầu."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_task.py:0
+#, python-format
+msgid "Only \"To Do\" or \"In Progress\" tasks can be marked as done."
+msgstr "Chỉ công việc \"Cần làm\" hoặc \"Đang thực hiện\" mới có thể đánh dấu hoàn thành."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_task.py:0
+#, python-format
+msgid "Completed tasks cannot be cancelled."
+msgstr "Không thể hủy công việc đã hoàn thành."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_proposal.py:0
+#, python-format
+msgid "Only draft proposals can be submitted."
+msgstr "Chỉ đề xuất ở trạng thái nháp mới có thể gửi."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_proposal.py:0
+#, python-format
+msgid "Only Service Managers can approve proposals."
+msgstr "Chỉ Quản lý dịch vụ mới có quyền phê duyệt đề xuất."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_proposal.py:0
+#, python-format
+msgid "Only submitted proposals can be approved."
+msgstr "Chỉ đề xuất đã gửi mới có thể phê duyệt."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_proposal.py:0
+#, python-format
+msgid "Only Service Managers can reject proposals."
+msgstr "Chỉ Quản lý dịch vụ mới có quyền từ chối đề xuất."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_proposal.py:0
+#, python-format
+msgid "Only submitted proposals can be rejected."
+msgstr "Chỉ đề xuất đã gửi mới có thể từ chối."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_proposal.py:0
+#, python-format
+msgid "Only submitted or rejected proposals can be reset to draft."
+msgstr "Chỉ đề xuất đã gửi hoặc đã từ chối mới có thể chuyển về nháp."
+
+# ============================================================================
+# CONFIGURATION MODULE - CẤU HÌNH
+# ============================================================================
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_configuration
+msgid "Configuration"
+msgstr "Cấu hình"
+
+# ============================================================================
+# SERVICE TYPE - LOẠI DỊCH VỤ
+# ============================================================================
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_type
+msgid "Service Type"
+msgstr "Loại dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_type
+#: model:ir.actions.act_window,name:customer_service_management.action_service_type
+msgid "Service Types"
+msgstr "Loại dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_type__name
+msgid "Service Type"
+msgstr "Tên loại dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_type__code
+msgid "Code"
+msgstr "Mã"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_type__color
+msgid "Color Index"
+msgstr "Màu sắc"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_type__service_ids
+msgid "Services"
+msgstr "Dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_service__service_type_id
+msgid "Service Type"
+msgstr "Loại dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.action_service_type
+msgid "Create your first Service Type"
+msgstr "Tạo loại dịch vụ đầu tiên"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.action_service_type
+msgid "Service types help classify and manage services more effectively."
+msgstr "Loại dịch vụ giúp phân loại và quản lý các dịch vụ hiệu quả hơn."
+
+#. module: customer_service_management
+#: code:addons/customer_service_management/models/service_type.py:0
+#, python-format
+msgid "Service Type Code must be unique!"
+msgstr "Mã loại dịch vụ phải là duy nhất!"
+
+# ============================================================================
+# TASK TEMPLATE - MẪU CÔNG VIỆC
+# ============================================================================
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_task_template
+msgid "Service Task Template"
+msgstr "Mẫu công việc"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_task_template
+#: model:ir.actions.act_window,name:customer_service_management.action_service_task_template
+msgid "Task Templates"
+msgstr "Mẫu công việc"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task_template__name
+msgid "Template Name"
+msgstr "Tên mẫu"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task_template__estimated_hours
+msgid "Estimated Hours"
+msgstr "Thời gian ước tính (giờ)"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task_template__priority
+msgid "Default Priority"
+msgstr "Mức ưu tiên mặc định"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_task_template__business_process_ids
+msgid "Related Business Processes"
+msgstr "Quy trình nghiệp vụ liên quan"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_task_template_form
+msgid "Related Processes"
+msgstr "Quy trình liên quan"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.action_service_task_template
+msgid "Create your first Task Template"
+msgstr "Tạo mẫu công việc đầu tiên"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.action_service_task_template
+msgid "Task templates help create tasks quickly with predefined information."
+msgstr "Mẫu công việc giúp tạo task nhanh chóng với thông tin định sẵn."
+
+# ============================================================================
+# BUSINESS PROCESS TEMPLATE - MẪU QUY TRÌNH NGHIỆP VỤ
+# ============================================================================
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_business_template
+msgid "Business Process Template"
+msgstr "Mẫu quy trình nghiệp vụ"
+
+#. module: customer_service_management
+#: model:ir.ui.menu,name:customer_service_management.menu_service_business_template
+#: model:ir.actions.act_window,name:customer_service_management.action_service_business_template
+msgid "Business Process Templates"
+msgstr "Mẫu quy trình nghiệp vụ"
+
+#. module: customer_service_management
+#: model:ir.model,name:customer_service_management.model_service_business_template_step
+msgid "Business Process Template Step"
+msgstr "Bước quy trình nghiệp vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_business_template__step_ids
+msgid "Process Steps"
+msgstr "Các bước quy trình"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_business_template_step__name
+msgid "Step Name"
+msgstr "Tên bước"
+
+#. module: customer_service_management
+#: model:ir.model.fields,field_description:customer_service_management.field_service_business_template_step__task_template_id
+msgid "Task Template"
+msgstr "Mẫu công việc"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.action_service_business_template
+msgid "Create your first Business Process Template"
+msgstr "Tạo mẫu quy trình nghiệp vụ đầu tiên"
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.action_service_business_template
+msgid "Process templates help standardize and quickly create business processes."
+msgstr "Mẫu quy trình giúp chuẩn hóa và tạo nhanh các quy trình nghiệp vụ."
+
+# ============================================================================
+# COMMON FIELDS - CÁC TRƯỜNG CHUNG
+# ============================================================================
+
+#. module: customer_service_management
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_type_form
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_task_template_form
+#: model:ir.ui.view,arch_db:customer_service_management.view_service_business_template_form
+msgid "Archived"
+msgstr "Đã lưu trữ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_type__name
+msgid "Service type name (e.g.: Cloud Service, IT Support, Consulting...)"
+msgstr "Tên loại dịch vụ (VD: Cloud Service, IT Support, Consulting...)"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_type__code
+msgid "Service type code (unique)"
+msgstr "Mã loại dịch vụ (duy nhất)"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_type__description
+msgid "Detailed description of the service type"
+msgstr "Mô tả chi tiết loại dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_type__sequence
+#: model:ir.model.fields,help:customer_service_management.field_service_task_template__sequence
+#: model:ir.model.fields,help:customer_service_management.field_service_business_template__sequence
+#: model:ir.model.fields,help:customer_service_management.field_service_business_template_step__sequence
+msgid "Display order"
+msgstr "Thứ tự hiển thị"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_type__active
+msgid "Is this service type still in use?"
+msgstr "Loại dịch vụ còn sử dụng không?"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_type__color
+msgid "Color displayed on interface"
+msgstr "Màu sắc hiển thị trên giao diện"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_type__service_count
+msgid "Number of services"
+msgstr "Số lượng dịch vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_task_template__name
+msgid "Task template name"
+msgstr "Tên mẫu công việc"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_task_template__description
+#: model:ir.model.fields,help:customer_service_management.field_service_business_template__description
+#: model:ir.model.fields,help:customer_service_management.field_service_business_template_step__description
+msgid "Detailed description"
+msgstr "Mô tả chi tiết"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_task_template__priority
+msgid "Default priority level"
+msgstr "Mức ưu tiên mặc định"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_task_template__estimated_hours
+msgid "Estimated time (hours)"
+msgstr "Thời gian ước tính (giờ)"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_task_template__business_process_ids
+msgid "Business processes using this template"
+msgstr "Các quy trình nghiệp vụ sử dụng mẫu này"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_business_template__name
+msgid "Process template name"
+msgstr "Tên mẫu quy trình"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_business_template__description
+msgid "Business process description"
+msgstr "Mô tả quy trình nghiệp vụ"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_business_template__step_ids
+msgid "Steps in the process"
+msgstr "Các bước trong quy trình"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_business_template_step__task_template_id
+msgid "Task template for this step"
+msgstr "Mẫu task cho bước này"
+
+#. module: customer_service_management
+#: model:ir.model.fields,help:customer_service_management.field_service_service__service_type_id
+msgid "Service category/type"
+msgstr "Loại/danh mục dịch vụ"
